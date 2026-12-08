@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بحث عن لغة JavaScript</title>
+<style>
+:root{--bg:#f4f7fb;--surface:#fff;--text:#202b3c;--muted:#5d6b82;--primary:#5b4bdb;--accent:#13a89e;--border:#e4e9f2;--shadow:0 12px 32px rgba(36,48,75,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.9;transition:.25s}
+body.dark{--bg:#111827;--surface:#1f2937;--text:#f3f4f6;--muted:#c0cada;--primary:#a99fff;--accent:#53d5c8;--border:#374151;--shadow:0 12px 32px rgba(0,0,0,.22)}
+.container{width:min(1050px,92%);margin:auto}header{background:linear-gradient(125deg,#4538b8,#7466ed 65%,#13a89e);color:white;padding:26px 0 58px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}.brand{font-weight:bold;font-size:1.15rem}.nav-links{display:flex;gap:18px;flex-wrap:wrap}.nav-links a{color:white;text-decoration:none}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:30px;align-items:center;padding-top:48px}.hero h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.35;margin:0 0 12px}.hero p{color:#f0efff}
+.student{display:inline-block;padding:9px 15px;border:1px solid rgba(255,255,255,.4);border-radius:30px;background:rgba(255,255,255,.12);font-size:.92rem}
+.code-art{direction:ltr;text-align:left;background:rgba(20,24,55,.72);border:1px solid rgba(255,255,255,.2);border-radius:18px;padding:24px;color:#d9e5ff;font:1rem/2 monospace}.yellow{color:#ffe08a}.green{color:#73e2c2}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}button{border:0;cursor:pointer;border-radius:10px;padding:11px 17px;font:inherit;font-weight:bold}.btn-light{background:white;color:#493bc0}.btn-outline{background:transparent;color:white;border:1px solid white}
+main{padding:38px 0 55px}section{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:25px;margin-bottom:22px;box-shadow:var(--shadow)}
+h2{color:var(--primary);margin:0 0 12px;font-size:1.55rem}h3{color:var(--accent);margin:20px 0 7px}.muted{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:18px}.card{background:var(--bg);border:1px solid var(--border);padding:17px;border-radius:14px}.card strong{color:var(--primary);display:block}
+table{width:100%;border-collapse:collapse;margin-top:12px}th,td{border:1px solid var(--border);padding:12px;text-align:right}th{background:var(--primary);color:white}tr:nth-child(even){background:var(--bg)}
+.topic-image{margin:18px auto 22px;text-align:center}.topic-image img{display:block;width:min(100%,520px);height:auto;margin:auto;border-radius:16px;border:1px solid var(--border);box-shadow:var(--shadow)}.topic-image figcaption{font-size:.9rem;margin-top:8px}
+.interactive-box{background:var(--bg);border:1px dashed var(--primary);border-radius:14px;padding:18px;margin-top:12px}#moreInfo{display:none}#moreInfo.show{display:block}.primary-btn{background:var(--primary);color:white}
+footer{text-align:center;color:var(--muted);padding:10px 0 28px}@media(max-width:720px){.hero{grid-template-columns:1fr;padding-top:32px}.cards{grid-template-columns:1fr}section{padding:19px}.nav-links{gap:11px}}
+</style></head><body>
+<header><div class="container"><nav><div class="brand">صفحة بحثية تعليمية</div><div class="nav-links"><a href="#intro">المقدمة</a> <a href="#topic">الموضوع</a> <a href="#uses">الاستخدامات</a> <a href="#references">المراجع</a></div></nav>
+<div class="hero"><div><h1>لغة JavaScript</h1><p>لغة برمجة تضيف التفاعل والحيوية إلى صفحات الويب، وتُعد من أهم التقنيات المستخدمة في تطوير المواقع والتطبيقات الحديثة.</p>
+<span class="student">اسم الطالبة: مريم محمد حامد الإمام الشربيني — الرقم الجامعي: 2501048</span>
+<div class="actions"><button class="btn-light" onclick="document.getElementById('topic').scrollIntoView()">ابدأ القراءة</button><button class="btn-outline" id="welcomeButton" type="button">رسالة ترحيب</button><button class="btn-outline" id="themeButton" type="button">تغيير الوضع</button></div></div>
+<div class="code-art"><div><span class="yellow">const</span> message = <span class="green">"Hello, World!"</span>;</div><div><span class="yellow">function</span> welcome() {</div><div>&nbsp;&nbsp;alert(message);</div><div>}</div><div>welcome();</div></div></div></div></header>
+<main class="container">
+<section id="intro"><h2>المقدمة</h2><p>أصبحت صفحات الويب جزءًا أساسيًا من حياتنا اليومية، ولم تعد تقتصر على عرض النصوص والصور فقط، بل أصبحت تقدم خدمات تفاعلية متنوعة. وتُعد لغة JavaScript من الأدوات المهمة التي ساعدت على هذا التطور؛ إذ تسمح للمطور بإضافة الحركة والاستجابة لتصرفات المستخدم داخل صفحة الويب.</p></section>
+<section id="topic"><h2>ما هي لغة JavaScript؟</h2><p>JavaScript هي لغة برمجة تُستخدم بشكل أساسي لإضافة التفاعل إلى صفحات الويب. تعمل عادةً داخل متصفح الإنترنت، ويمكن استخدامها أيضًا في تطوير تطبيقات الخادم باستخدام بيئات تشغيل مثل Node.js.</p>
+<figure class="topic-image"><img src="javascript-image.png" alt="رسم توضيحي يرمز إلى لغة JavaScript وبرمجة صفحات الويب"><figcaption class="muted">رسم توضيحي يعبّر عن استخدام JavaScript في تطوير صفحات الويب.</figcaption></figure>
+<h3>كيف تعمل؟</h3><p>يقرأ المتصفح تعليمات JavaScript وينفذها، فتستطيع الصفحة الاستجابة لأحداث مثل الضغط على زر، أو إدخال نص، أو تحميل محتوى. ويمكن للغة تعديل عناصر HTML وتغيير تنسيق CSS دون الحاجة إلى إعادة تحميل الصفحة بالكامل في كثير من الحالات.</p>
+<div class="interactive-box"><strong>جرّبي التفاعل بنفسك:</strong><p>اضغطي على الزر لعرض معلومة إضافية عن JavaScript.</p><button class="primary-btn" id="infoButton" type="button">اعرضي المعلومة</button><p id="moreInfo" class="muted">تُستخدم JavaScript مع HTML لبناء هيكل الصفحة، ومع CSS لتنسيق مظهرها، لتعمل التقنيات الثلاث معًا على إنشاء تجربة ويب متكاملة.</p></div></section>
+<section id="uses"><h2>أهم استخدامات JavaScript</h2><div class="cards"><div class="card"><strong>تطوير واجهات المواقع</strong><span class="muted">إنشاء قوائم تفاعلية ونماذج وأزرار تستجيب للمستخدم.</span></div><div class="card"><strong>تطبيقات الويب</strong><span class="muted">بناء تطبيقات تعمل من خلال المتصفح وتحدّث المحتوى بسرعة.</span></div><div class="card"><strong>تطوير الخوادم</strong><span class="muted">استخدام بيئات مثل Node.js للتعامل مع الطلبات والبيانات.</span></div></div>
+<h3>مميزات اللغة وبعض التحديات</h3><ul><li>تعمل في معظم متصفحات الإنترنت الحديثة.</li><li>تدعم إنشاء صفحات تفاعلية وتحسين تجربة المستخدم.</li><li>لها مجتمع كبير ومكتبات وأطر عمل كثيرة.</li><li>يجب كتابة الشيفرة واختبارها بعناية لتجنب الأخطاء والثغرات الأمنية.</li></ul></section>
+<section><h2>أمثلة على وظائف JavaScript</h2><p class="muted">يوضح الجدول بعض المهام التي يمكن تنفيذها باستخدام اللغة.</p><table><thead><tr><th>المهمة</th><th>مثال</th><th>الفائدة</th></tr></thead><tbody><tr><td>التعامل مع الأزرار</td><td>تنفيذ أمر عند الضغط</td><td>جعل الصفحة تفاعلية</td></tr><tr><td>التحقق من البيانات</td><td>فحص نموذج التسجيل</td><td>تقليل أخطاء الإدخال</td></tr><tr><td>تحديث المحتوى</td><td>تغيير نص داخل الصفحة</td><td>عرض معلومات دون إعادة تحميل كاملة</td></tr></tbody></table></section>
+<section><h2>الخاتمة</h2><p>في النهاية، تُعد JavaScript من اللغات الأساسية في تطوير الويب؛ لأنها تمنح صفحات الإنترنت القدرة على التفاعل مع المستخدم. ومع تعلم أساسياتها والتدرب عليها، يمكن إنشاء صفحات وتطبيقات أكثر فاعلية وسهولة في الاستخدام.</p></section>
+<section id="references"><h2>المراجع</h2><ul><li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener">MDN Web Docs — JavaScript</a></li><li><a href="https://www.w3schools.com/js/" target="_blank" rel="noopener">W3Schools — JavaScript Tutorial</a></li><li><a href="https://javascript.info/" target="_blank" rel="noopener">The Modern JavaScript Tutorial</a></li></ul></section>
+</main><footer class="container">تم إعداد هذه الصفحة باستخدام HTML وCSS وJavaScript.</footer>
+<script>
+document.getElementById('welcomeButton').addEventListener('click',function(){alert('أهلًا وسهلًا بكِ في صفحة البحث عن لغة JavaScript! نتمنى لكِ قراءة ممتعة.');});
+const infoButton=document.getElementById('infoButton'),moreInfo=document.getElementById('moreInfo');
+infoButton.addEventListener('click',function(){moreInfo.classList.toggle('show');infoButton.textContent=moreInfo.classList.contains('show')?'إخفاء المعلومة':'اعرضي المعلومة';});
+const themeButton=document.getElementById('themeButton');
+themeButton.addEventListener('click',function(){document.body.classList.toggle('dark');themeButton.textContent=document.body.classList.contains('dark')?'الوضع الفاتح':'تغيير الوضع';});
+</script></body></html>
